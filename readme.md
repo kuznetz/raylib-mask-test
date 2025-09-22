@@ -1,6 +1,7 @@
 # Mask Demo - 3D Camera with Rendering Effects
 
-A C++ application built with raylib that demonstrates different rendering modes using masks, multiple cameras, and shader effects.
+![Raylib Mask Demo](./view.jpg)
+A raylib demo that show different rendering modes using masks, multiple cameras, and shader effects.
 
 ## Features
 
